@@ -1,0 +1,17 @@
+export { default as CompanyLogo } from "./company.png";
+export { default as Key } from "./key.png";
+export { default as LoginBG } from "./login-bg.jpg";
+export { default as LoginDots1 } from "./dots-login-1.png";
+export { default as LoginDots2 } from "./dots-login-2.png";
+export { default as Loading } from "./loading.svg";
+export { default as Menu1 } from "./menu-1.svg";
+export { default as LoadingBlack } from "./loading-black.svg";
+export { default as DotsBottom } from "./dots-bottom.png";
+export { default as ColoredDots } from "./colored-dots.png";
+export { default as EmptyState } from "./empty-state.png";
+export { default as ModalSuccessBG } from "./modal-success-bg.png";
+export { default as ModalSuccessIcon } from "./succes-modal.png";
+export { default as ModalDeleteBG } from "./modal-delete-bg.png";
+export { default as ModalDeleteIcon } from "./delete-modal.png";
+export { default as ModalWarningBG } from "./modal-warning-bg.png";
+export { default as ModalWarningIcon } from "./modal-warning-icon.png";
